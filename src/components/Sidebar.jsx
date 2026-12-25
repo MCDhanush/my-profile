@@ -33,6 +33,21 @@ export default function Sidebar() {
         </h2>
         <p className="mt-4 max-w-xs text-slate leading-relaxed">{profile.tagline}</p>
 
+        <nav className="mt-8 flex gap-3 lg:hidden" aria-label="Explore">
+          <Link
+            to="/blog"
+            className="inline-flex min-h-11 items-center rounded-md border border-navy-lightest px-4 font-mono text-sm text-slate-light transition-colors hover:border-teal hover:text-teal focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal"
+          >
+            Blog
+          </Link>
+          <Link
+            to="/playground"
+            className="inline-flex min-h-11 items-center rounded-md border border-navy-lightest px-4 font-mono text-sm text-slate-light transition-colors hover:border-teal hover:text-teal focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal"
+          >
+            Playground
+          </Link>
+        </nav>
+
         <nav className="mt-16 hidden lg:block" aria-label="In-page">
           <ul className="space-y-5">
             {navLinks.map((link) => (
